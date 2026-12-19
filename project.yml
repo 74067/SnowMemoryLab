@@ -1,0 +1,22 @@
+
+name: SnowMemoryLab
+
+options:
+  bundleIdPrefix: com.74067
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  SnowMemoryLab:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.74067.SnowMemoryLab
+        PRODUCT_NAME: SnowMemoryLab
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: SnowMemoryLab
